@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thehumblewonder.com/sitemap.xml
